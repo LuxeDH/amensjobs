@@ -1,0 +1,64 @@
+item.lumberjack_axe.name=Валочный топор
+item.miner_pickaxe.name=Проходческая кирка
+
+job.amensjobs.name.tree=Дерево
+job.amensjobs.name.ore=Руда
+
+chat.amensjobs.shift.recovered=§e[AmensJobs] §fПредыдущая смена была прервана, вещи возвращены.
+chat.amensjobs.login.welcome=§a[AmensJobs] §fСистема заданий активна! Найди NPC.
+chat.amensjobs.objective_complete=§a★ %s завершено! §6+%d§f жетонов. Новая цель!
+
+chat.amensjobs.quest.already_active=§cУ тебя уже есть активная работа!
+chat.amensjobs.shift.earned=§fЗаработано за смену: §6%d§f жетонов
+
+chat.amensjobs.lumberjack.other_job_active=§cКузьма: Сначала закончи другую работу!
+chat.amensjobs.lumberjack.shift_started=§a★ Кузьма: Смена началась! §f%s§7 (прочность: %d, награда: %d)
+chat.amensjobs.boss.announce.lumberjack=§6§l★ У игрока %s появилась БОССОВАЯ цель — древо-исполин! §r§6Не упусти шанс глянуть, как он справится.
+chat.amensjobs.lumberjack.shift_complete=§6Кузьма: Смена завершена.
+chat.amensjobs.lumberjack.trees_cut=§fСрублено деревьев: §e%d
+chat.amensjobs.miner_unlocked=§d★ Открыт доступ к Дарье (Шахтёр)!
+
+chat.amensjobs.miner.not_enough_earnings=§cДарья: Ты ещё не заработал достаточно! Нужно ещё %d жетонов у лесоруба.
+chat.amensjobs.miner.other_job_active=§cДарья: Сначала закончи другую работу!
+chat.amensjobs.miner.no_ore_configured=§cДарья: Нет настроенных блоков руды уровня %d. Используй /jobs setore %d стоя на нужном месте.
+chat.amensjobs.miner.shift_started=§a★ Дарья: Смена началась! §f%s§7 (прочность: %d, награда: %d)
+chat.amensjobs.boss.announce.miner=§6§l★ У игрока %s появилась БОССОВАЯ цель — легендарная жила! §r§6Не упусти шанс глянуть, как он справится.
+chat.amensjobs.miner.shift_complete=§3Дарья: Смена завершена.
+chat.amensjobs.miner.ore_mined=§fДобыто руды: §e%d
+
+chat.amensjobs.shop.item_unavailable=§cЭтот предмет недоступен.
+chat.amensjobs.shop.not_enough_cubics=§cНедостаточно жетонов. Нужно: %d
+chat.amensjobs.shop.inventory_full=§cОсвободи место в инвентаре!
+chat.amensjobs.shop.spend_error=§cОшибка списания жетонов.
+chat.amensjobs.shop.purchased=§aКуплено: §f%s x%d §7за §6%d §7жетонов
+
+chat.amensjobs.workworld.missing_dimension=§cОшибка: мир с ID %d не существует!
+
+gui.amensjobs.shop.title=§eПрохор §7— §fМагазин
+gui.amensjobs.shop.balance=§7Баланс: §6%d §7жетонов
+gui.amensjobs.shop.price=§7Цена: §6%d §7к.
+gui.amensjobs.shop.unavailable=§c[нет] §f%s
+gui.amensjobs.shop.close=§cЗакрыть
+
+gui.amensjobs.dialog.greeting.lumberjack=Привет! Готов рубить деревья?
+gui.amensjobs.dialog.greeting.miner=Здравствуй. Готов добывать руду?
+gui.amensjobs.dialog.title.lumberjack=§6%s §7— §fЛесоруб
+gui.amensjobs.dialog.title.miner=§5%s §7— §fШахтёр
+gui.amensjobs.dialog.level.easy=§eОбычный  §7(прост, мало награды)
+gui.amensjobs.dialog.level.medium=§bСредний   §7(сложнее, больше)
+gui.amensjobs.dialog.level.hard=§dДревний   §7(жёстко, много)
+gui.amensjobs.dialog.level.random=§aСлучайный уровень
+gui.amensjobs.dialog.cancel=§cОтмена
+
+gui.amensjobs.overlay.job.lumberjack=§a⚔ Лесоруб
+gui.amensjobs.overlay.job.miner=§9⛏ Шахтёр
+gui.amensjobs.overlay.level= §7[Ур. %d]
+gui.amensjobs.overlay.shift_title=§6§l⭐ Смена
+gui.amensjobs.overlay.earned_label=§fЗаработано:
+gui.amensjobs.overlay.earned_value=§e%d §7жетонов
+gui.amensjobs.overlay.completed_trees=§a%d §7деревьев
+gui.amensjobs.overlay.completed_ores=§a%d §7руд
+gui.amensjobs.overlay.target_coords=§7Цель: §f[%d, %d, %d]
+gui.amensjobs.overlay.target_distance=§7Дистанция: %s §7блоков
+gui.amensjobs.overlay.flash_reward=§l★ +%d жетонов!
+gui.amensjobs.overlay.boss_label=БОССОВАЯ ЦЕЛЬ

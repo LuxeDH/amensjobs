@@ -1,0 +1,64 @@
+item.lumberjack_axe.name=Felling Axe
+item.miner_pickaxe.name=Tunneling Pick
+
+job.amensjobs.name.tree=Tree
+job.amensjobs.name.ore=Ore
+
+chat.amensjobs.shift.recovered=§e[AmensJobs] §fYour previous shift was interrupted, your items were restored.
+chat.amensjobs.login.welcome=§a[AmensJobs] §fThe job system is active! Find an NPC.
+chat.amensjobs.objective_complete=§a★ %s complete! §6+%d§f tokens. New target!
+
+chat.amensjobs.quest.already_active=§cYou already have an active job!
+chat.amensjobs.shift.earned=§fEarned this shift: §6%d§f tokens
+
+chat.amensjobs.lumberjack.other_job_active=§cKuzma: Finish your other job first!
+chat.amensjobs.lumberjack.shift_started=§a★ Kuzma: Shift started! §f%s§7 (durability: %d, reward: %d)
+chat.amensjobs.boss.announce.lumberjack=§6§l★ %s just got a BOSS objective - a giant tree! §r§6Don't miss watching them handle it.
+chat.amensjobs.lumberjack.shift_complete=§6Kuzma: Shift complete.
+chat.amensjobs.lumberjack.trees_cut=§fTrees cut: §e%d
+chat.amensjobs.miner_unlocked=§d★ Darya (Miner) is now available!
+
+chat.amensjobs.miner.not_enough_earnings=§cDarya: You haven't earned enough yet! You need %d more tokens from the lumberjack.
+chat.amensjobs.miner.other_job_active=§cDarya: Finish your other job first!
+chat.amensjobs.miner.no_ore_configured=§cDarya: No ore blocks configured for level %d. Use /jobs setore %d while standing at the desired spot.
+chat.amensjobs.miner.shift_started=§a★ Darya: Shift started! §f%s§7 (durability: %d, reward: %d)
+chat.amensjobs.boss.announce.miner=§6§l★ %s just got a BOSS objective - a legendary ore vein! §r§6Don't miss watching them handle it.
+chat.amensjobs.miner.shift_complete=§3Darya: Shift complete.
+chat.amensjobs.miner.ore_mined=§fOre mined: §e%d
+
+chat.amensjobs.shop.item_unavailable=§cThis item is unavailable.
+chat.amensjobs.shop.not_enough_tokens=§cNot enough tokens. Needed: %d
+chat.amensjobs.shop.inventory_full=§cFree up some space in your inventory!
+chat.amensjobs.shop.spend_error=§cFailed to deduct tokens.
+chat.amensjobs.shop.purchased=§aPurchased: §f%s x%d §7for §6%d §7tokens
+
+chat.amensjobs.workworld.missing_dimension=§cError: world with ID %d doesn't exist!
+
+gui.amensjobs.shop.title=§eProkhor §7— §fShop
+gui.amensjobs.shop.balance=§7Balance: §6%d §7tokens
+gui.amensjobs.shop.price=§7Price: §6%d §7c.
+gui.amensjobs.shop.unavailable=§c[N/A] §f%s
+gui.amensjobs.shop.close=§cClose
+
+gui.amensjobs.dialog.greeting.lumberjack=Hi! Ready to chop some trees?
+gui.amensjobs.dialog.greeting.miner=Hello. Ready to mine some ore?
+gui.amensjobs.dialog.title.lumberjack=§6%s §7— §fLumberjack
+gui.amensjobs.dialog.title.miner=§5%s §7— §fMiner
+gui.amensjobs.dialog.level.easy=§eNormal  §7(easy, low reward)
+gui.amensjobs.dialog.level.medium=§bMedium   §7(harder, more reward)
+gui.amensjobs.dialog.level.hard=§dAncient   §7(brutal, huge reward)
+gui.amensjobs.dialog.level.random=§aRandom level
+gui.amensjobs.dialog.cancel=§cCancel
+
+gui.amensjobs.overlay.job.lumberjack=§a⚔ Lumberjack
+gui.amensjobs.overlay.job.miner=§9⛏ Miner
+gui.amensjobs.overlay.level= §7[Lvl %d]
+gui.amensjobs.overlay.shift_title=§6§l⭐ Shift
+gui.amensjobs.overlay.earned_label=§fEarned:
+gui.amensjobs.overlay.earned_value=§e%d §7tokens
+gui.amensjobs.overlay.completed_trees=§a%d §7trees
+gui.amensjobs.overlay.completed_ores=§a%d §7ores
+gui.amensjobs.overlay.target_coords=§7Target: §f[%d, %d, %d]
+gui.amensjobs.overlay.target_distance=§7Distance: %s §7blocks
+gui.amensjobs.overlay.flash_reward=§l★ +%d tokens!
+gui.amensjobs.overlay.boss_label=BOSS OBJECTIVE
